@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: #f5f0e9;">
+
+    <div class="container-fluid"></div>
+    <nav class="navbar navbar-expand-md navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#"><span class="text-warning">ProudVaa</span>&nbsp;Resort</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">HOME</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="room.html">ROOM</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="booking.html">BOOKING</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+<div class="container py-4">
+    <h2 class="mb-4">BOOKING</h2>
+    <form action="https://httpbin.org/post" method="POST" class="needs-validation">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">ชื่อ - สกุล</label>
+                <input type="text" name="fullname" class="form-control" required oninvalid="this.setCustomValidity('โปรดกรอกชื่อ-สกุล')" oninput="this.setCustomValidity('')">
+                
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">เบอร์ติดต่อ</label>
+                <input type="tel" name="phone" class="form-control" required oninvalid="this.setCustomValidity('โปรดกรอกเบอร์ติดต่อ')" oninput="this.setCustomValidity('')">
+                
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">อีเมล</label>
+                <input type="email" name="email" class="form-control" required oninvalid="this.setCustomValidity('โปรดกรอกอีเมลให้ถูกต้อง')" oninput="this.setCustomValidity('')">
+                
+            </div>
+        </div>
+
+        <hr class="my-4" />
+
+        <h5 class="mb-3">Room Type</h5>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="room_type" value="Standard" required>
+                    <label class="form-check-label">Pool Suite Ocean Room</label>
+                </div>
+                <img src="image/room1-1.JPG" alt="Pool Suite Ocean Room" class="img-fluid rounded">
+            </div>
+
+            <div class="col-md-4">
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="room_type" value="Deluxe" required>
+                    <label class="form-check-label">Penthouse Ocean</label>
+                </div>
+                <img src="image/room3-1.JPG" alt="Penthouse Ocean" class="img-fluid rounded">
+            </div>
+
+            <div class="col-md-4">
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="room_type" value="Suite" required>
+                    <label class="form-check-label">Luxury Pool Villa Ocean</label>
+                </div>
+                <img src="image/room4-1.JPG" alt="Luxury Pool Villa Ocean" class="img-fluid rounded">
+            </div>
+        </div>
+
+        <hr class="my-4" />
+
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label"><h5>Check-in</h5></label>
+                <input type="date" name="checkin" class="form-control" required oninvalid="this.setCustomValidity('โปรดเลือกวันที่เช็คอิน')" oninput="this.setCustomValidity('')">
+                
+            </div>
+            <div class="col-md-6">
+                <label class="form-label"><h5>Check-out</h5></label>
+                <input type="date" name="checkout" class="form-control" required oninvalid="this.setCustomValidity('โปรดเลือกวันที่เช็คเอาท์')" oninput="this.setCustomValidity('')">
+                
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <button type="submit" class="btn btn-primary">ยืนยันการจอง</button>
+        </div>
+    </form>
+</div>
+
+<footer class="bg-dark text-light pt-5 pb-4 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold mb-3">โรงแรมพราววา รีสอร์ท<br> (Proudvaa Resort)</h5>
+                <p class="mb-1">
+                    99 หมู่ 5 ถนนเลียบหาดกะตะ<br>
+                    ตำบลกะรน อำเภอเมืองภูเก็ต<br>
+                    จังหวัดภูเก็ต 83100 ประเทศไทย
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold mb-3">ติดต่อเรา</h5>
+                <p class="mb-1">โทร: 076-123-456</p>
+                <p class="mb-1">อีเมล: info@proudvaaresort.com</p>
+                <p class="mb-1">Facebook: Proudvaa Resort Phuket</p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold mb-3">ลิงก์เมนู</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-light text-decoration-none">หน้าหลัก</a></li>
+                    <li><a href="room.html" class="text-light text-decoration-none">ห้องพัก</a></li>
+                    <li><a href="booking.html" class="text-light text-decoration-none">จองห้องพัก</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <hr class="border-light">
+        <div class="text-center">
+            <p class="mb-0">© 2025 Proudvaa Resort Phuket — All Rights Reserved</p>
+        </div>
+
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
